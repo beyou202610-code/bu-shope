@@ -1,0 +1,85 @@
+{
+ "wa": "910000000000",
+ "items": [
+  {
+   "id": "everyday-tee",
+   "n": "Everyday tee",
+   "t": "tee",
+   "p": "₹349",
+   "z": [
+    "4-5",
+    "6-7",
+    "8"
+   ],
+   "d": "Soft, breathable and easy to wear all day. A comfortable piece for play, school and family time.",
+   "mi": [],
+   "out": false
+  },
+  {
+   "id": "play-shorts",
+   "n": "Play shorts",
+   "t": "shorts",
+   "p": "₹399",
+   "z": [
+    "4-5",
+    "6-7"
+   ],
+   "d": "Soft, breathable and easy to wear all day. A comfortable piece for play, school and family time.",
+   "mi": [],
+   "out": false
+  },
+  {
+   "id": "soft-frock",
+   "n": "Soft frock",
+   "t": "dress",
+   "p": "₹599",
+   "z": [
+    "4-5",
+    "6-7"
+   ],
+   "d": "Soft, breathable and easy to wear all day. A comfortable piece for play, school and family time.",
+   "mi": [],
+   "out": false
+  },
+  {
+   "id": "linen-shirt",
+   "n": "Linen shirt",
+   "t": "tee",
+   "p": "₹449",
+   "z": [
+    "6-7",
+    "8"
+   ],
+   "d": "Soft, breathable and easy to wear all day. A comfortable piece for play, school and family time.",
+   "mi": [],
+   "out": false
+  },
+  {
+   "id": "easy-joggers",
+   "n": "Easy joggers",
+   "t": "shorts",
+   "p": "₹499",
+   "z": [
+    "6-7",
+    "8"
+   ],
+   "d": "Soft, breathable and easy to wear all day. A comfortable piece for play, school and family time.",
+   "mi": [],
+   "out": false
+  },
+  {
+   "id": "festive-kurta-set",
+   "n": "Festive kurta set",
+   "t": "dress",
+   "p": "₹899",
+   "z": [
+    "4-5",
+    "6-7",
+    "8"
+   ],
+   "d": "Soft, breathable and easy to wear all day. A comfortable piece for play, school and family time.",
+   "mi": [],
+   "out": false
+  }
+ ]
+}
